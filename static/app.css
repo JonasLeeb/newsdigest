@@ -41,6 +41,7 @@ section>h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:va
 .chip.bR{background:var(--R);color:#fff;border-color:transparent}
 .card h3{font-size:16.5px;line-height:1.28;font-weight:650;letter-spacing:-.01em}
 .card .sum{font-size:14px;color:var(--muted);margin-top:5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.card .sum.long{-webkit-line-clamp:3}
 .bar{display:flex;height:7px;border-radius:4px;overflow:hidden;margin-top:10px;background:var(--line)}
 .bar i{display:block}
 .bar .L{background:var(--L)}.bar .C{background:var(--C)}.bar .R{background:var(--R)}
@@ -83,6 +84,7 @@ mark{background:rgba(242,201,76,.45);color:inherit;border-radius:2px}
 .sheet-body{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:16px 16px calc(env(safe-area-inset-bottom) + 30px)}
 .detail h2{font-size:22px;line-height:1.22;letter-spacing:-.015em;margin:6px 0 8px}
 .detail .sum{color:var(--muted);font-size:15px}
+.detail .facts{font-size:13px;color:var(--muted);margin-top:8px;padding-left:9px;border-left:2px solid var(--line)}
 .detail .lead{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--R);text-decoration:none}
 .box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:14px}
 .box h4{font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:8px}
