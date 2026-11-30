@@ -127,7 +127,7 @@ function snapFromCard(c) {
   const srcs = [...c.sources].sort((a, b) => b.published.localeCompare(a.published));
   return {
     key: `r:${ckey(c)}`, kind: "radar", type: c.type, topic: t?.name || "", title: c.headline,
-    summary: c.facts || "", entity: c.entity || "", link: srcs[0]?.link || "", published: c.updated,
+    summary: c.summary || c.facts || "", entity: c.entity || "", link: srcs[0]?.link || "", published: c.updated,
     sources: srcs.slice(0, 8).map((x) => ({ outlet: x.outlet, title: x.title, link: x.link, published: x.published })),
   };
 }
@@ -208,7 +208,7 @@ function rcard(c, topicsById, lastSeen) {
     <div class="meta">${isNew ? `<span class="newdot"></span>` : ""}<span class="chip" style="background:${color};color:#fff;border-color:transparent">${label}</span>
       ${t ? `<span class="chip">${esc(t.name)}</span>` : ""}<span>${c.sources.length} source${c.sources.length > 1 ? "s" : ""} · ${ago(c.updated)}</span>${isSaved(`r:${ckey(c)}`) ? `<span class="star">★</span>` : ""}</div>
     <h3>${esc(c.headline)}</h3>
-    ${c.facts ? `<p class="sum">${esc(c.facts)}</p>` : ""}
+    ${c.summary ? `<p class="sum long">${esc(c.summary)}</p>` : c.facts ? `<p class="sum">${esc(c.facts)}</p>` : ""}
     ${c.entity ? `<p class="ent">${esc(c.entity)}</p>` : ""}
   </a>`;
 }
@@ -294,7 +294,8 @@ function cardSheet(arg) {
     <div class="meta"><span class="chip" style="background:${color};color:#fff;border-color:transparent">${label}</span>
       ${t ? `<span class="chip">${esc(t.name)}</span>` : ""}<span>importance ${c.importance}/5</span></div>
     <h2>${esc(c.headline)}</h2>
-    ${c.facts ? `<p class="sum">${esc(c.facts)}</p>` : ""}
+    ${c.summary ? `<p class="sum">${esc(c.summary)}</p>` : ""}
+    ${c.facts ? `<p class="${c.summary ? "facts" : "sum"}">${esc(c.facts)}</p>` : ""}
     ${c.entity ? `<p class="ent" style="margin-top:6px">${esc(c.entity)}</p>` : ""}
     <div class="fb">${saveBtn(snapFromCard(c).key, "radar", k)}</div>
     <div class="fb">

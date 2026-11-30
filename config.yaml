@@ -58,3 +58,10 @@ radar:
   backfill_candidates: 100
   batch_size: 60               # candidates per Claude call
   keep_days: 60                # how long event cards stay in the app
+  summaries: true              # 2nd pass: fetch article text for accepted events and write a real summary
+  summary_max_per_run: 15      # cap per run (bounds the token spike after adding/editing a topic)
+  summary_words: 800           # article text sent per event (lead paragraphs carry the facts)
+  summary_batch: 8             # events per Claude call
+  summary_fetch_tries: 2       # sources tried per event before falling back to RSS/arXiv text
+  resummarize_importance: 4    # importance >= this: refresh the summary once ...
+  resummarize_new_sources: 3   # ... after this many additional sources
