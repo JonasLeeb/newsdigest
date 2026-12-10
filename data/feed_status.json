@@ -3,624 +3,624 @@
   "ok": true,
   "n": 50,
   "url": "https://taz.de/!p4608;rss/",
-  "time": "2026-12-10T19:02:02.896409+00:00"
+  "time": "2026-12-10T21:02:19.319671+00:00"
  },
  "nd": {
   "ok": true,
   "n": 20,
   "url": "https://www.nd-aktuell.de/rss/aktuell.php",
-  "time": "2026-12-10T19:02:02.852781+00:00"
+  "time": "2026-12-10T21:02:19.148675+00:00"
  },
  "Frankfurter Rundschau": {
   "ok": true,
   "n": 40,
   "url": "https://www.fr.de/politik/rssfeed.rdf",
-  "time": "2026-12-10T19:02:02.794366+00:00"
+  "time": "2026-12-10T21:02:18.799679+00:00"
  },
  "Der Spiegel": {
   "ok": true,
   "n": 30,
   "url": "https://www.spiegel.de/schlagzeilen/index.rss",
-  "time": "2026-12-10T19:02:02.444841+00:00"
+  "time": "2026-12-10T21:02:18.618652+00:00"
  },
  "Der Spiegel Inland": {
   "ok": true,
   "n": 20,
   "url": "https://www.spiegel.de/politik/deutschland/index.rss",
-  "time": "2026-12-10T19:02:02.454314+00:00"
+  "time": "2026-12-10T21:02:18.607046+00:00"
  },
  "S\u00fcddeutsche Zeitung": {
   "ok": true,
   "n": 15,
   "url": "https://rss.sueddeutsche.de/rss/Topthemen",
-  "time": "2026-12-10T19:02:02.294921+00:00"
+  "time": "2026-12-10T21:02:18.505939+00:00"
  },
  "Die Zeit": {
   "ok": true,
   "n": 15,
   "url": "https://newsfeed.zeit.de/index",
-  "time": "2026-12-10T19:02:02.162758+00:00"
+  "time": "2026-12-10T21:02:18.190630+00:00"
  },
  "stern": {
   "ok": true,
   "n": 20,
   "url": "https://www.stern.de/feed/standard/alle-nachrichten/",
-  "time": "2026-12-10T19:02:02.285321+00:00"
+  "time": "2026-12-10T21:02:18.837673+00:00"
  },
  "tagesschau": {
   "ok": true,
   "n": 66,
   "url": "https://www.tagesschau.de/index~rss2.xml",
-  "time": "2026-12-10T19:02:02.679571+00:00"
+  "time": "2026-12-10T21:02:18.879089+00:00"
  },
  "tagesschau Inland": {
   "ok": true,
   "n": 49,
   "url": "https://www.tagesschau.de/inland/index~rss2.xml",
-  "time": "2026-12-10T19:02:02.594460+00:00"
+  "time": "2026-12-10T21:02:18.755369+00:00"
  },
  "ZDFheute": {
   "ok": true,
-  "n": 179,
+  "n": 176,
   "url": "https://www.zdf.de/rss/zdf/nachrichten",
-  "time": "2026-12-10T19:02:03.526030+00:00"
+  "time": "2026-12-10T21:02:20.008947+00:00"
  },
  "Deutschlandfunk": {
   "ok": true,
-  "n": 42,
+  "n": 44,
   "url": "https://www.deutschlandfunk.de/nachrichten-100.rss",
-  "time": "2026-12-10T19:02:02.544879+00:00"
+  "time": "2026-12-10T21:02:18.782386+00:00"
  },
  "n-tv": {
   "ok": true,
   "n": 50,
   "url": "https://www.n-tv.de/rss",
-  "time": "2026-12-10T19:02:02.390494+00:00"
+  "time": "2026-12-10T21:02:18.494897+00:00"
  },
  "Handelsblatt": {
   "ok": true,
   "n": 50,
   "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
-  "time": "2026-12-10T19:02:02.522894+00:00"
+  "time": "2026-12-10T21:02:18.721427+00:00"
  },
  "DW Deutsch": {
   "ok": true,
-  "n": 86,
+  "n": 88,
   "url": "https://rss.dw.com/xml/rss-de-all",
-  "time": "2026-12-10T19:02:02.898427+00:00"
+  "time": "2026-12-10T21:02:19.009304+00:00"
  },
  "FAZ": {
   "ok": true,
-  "n": 170,
+  "n": 164,
   "url": "https://www.faz.net/rss/aktuell/",
-  "time": "2026-12-10T19:02:02.777236+00:00"
+  "time": "2026-12-10T21:02:19.872042+00:00"
  },
  "FAZ Politik Inland": {
   "ok": true,
   "n": 36,
   "url": "https://www.faz.net/rss/aktuell/politik/inland/",
-  "time": "2026-12-10T19:02:02.711644+00:00"
+  "time": "2026-12-10T21:02:19.901458+00:00"
  },
  "Die Welt": {
   "ok": true,
   "n": 30,
   "url": "https://www.welt.de/feeds/latest.rss",
-  "time": "2026-12-10T19:02:02.844231+00:00"
+  "time": "2026-12-10T21:02:19.169124+00:00"
  },
  "Focus": {
   "ok": true,
   "n": 400,
   "url": "https://www.focus.de/rss",
-  "time": "2026-12-10T19:02:03.936410+00:00"
+  "time": "2026-12-10T21:02:20.354639+00:00"
  },
  "NZZ": {
   "ok": true,
   "n": 16,
   "url": "https://www.nzz.ch/recent.rss",
-  "time": "2026-12-10T19:02:02.863832+00:00"
+  "time": "2026-12-10T21:02:19.016731+00:00"
  },
  "Cicero": {
   "ok": true,
   "n": 10,
   "url": "https://www.cicero.de/rss.xml",
-  "time": "2026-12-10T19:02:03.172737+00:00"
+  "time": "2026-12-10T21:02:19.693318+00:00"
  },
  "Bild": {
   "ok": true,
   "n": 50,
   "url": "https://www.bild.de/feed/alles.xml",
-  "time": "2026-12-10T19:02:03.352008+00:00"
+  "time": "2026-12-10T21:02:19.481243+00:00"
  },
  "Apollo News": {
   "ok": true,
   "n": 10,
   "url": "https://apollo-news.net/feed/",
-  "time": "2026-12-10T19:02:03.247656+00:00"
+  "time": "2026-12-10T21:02:19.126669+00:00"
  },
  "Tichys Einblick": {
   "ok": true,
   "n": 10,
   "url": "https://www.tichyseinblick.de/feed/",
-  "time": "2026-12-10T19:02:05.219129+00:00"
+  "time": "2026-12-10T21:02:21.323009+00:00"
  },
  "Junge Freiheit": {
   "ok": true,
   "n": 30,
   "url": "https://jungefreiheit.de/feed/",
-  "time": "2026-12-10T19:02:03.354387+00:00"
+  "time": "2026-12-10T21:02:19.810651+00:00"
  },
  "The Guardian": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss",
-  "time": "2026-12-10T19:02:02.964914+00:00"
+  "time": "2026-12-10T21:02:19.331487+00:00"
  },
  "The New York Times": {
   "ok": true,
-  "n": 55,
+  "n": 54,
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
-  "time": "2026-12-10T19:02:03.047642+00:00"
+  "time": "2026-12-10T21:02:19.236888+00:00"
  },
  "NPR": {
   "ok": true,
   "n": 10,
   "url": "https://feeds.npr.org/1004/rss.xml",
-  "time": "2026-12-10T19:02:03.142653+00:00"
+  "time": "2026-12-10T21:02:19.298988+00:00"
  },
  "Al Jazeera": {
   "ok": true,
   "n": 25,
   "url": "https://www.aljazeera.com/xml/rss/all.xml",
-  "time": "2026-12-10T19:02:03.099199+00:00"
+  "time": "2026-12-10T21:02:19.342851+00:00"
  },
  "BBC News": {
   "ok": true,
   "n": 35,
   "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
-  "time": "2026-12-10T19:02:03.001884+00:00"
+  "time": "2026-12-10T21:02:19.359339+00:00"
  },
  "DW English": {
   "ok": true,
   "n": 147,
   "url": "https://rss.dw.com/xml/rss-en-all",
-  "time": "2026-12-10T19:02:03.067874+00:00"
+  "time": "2026-12-10T21:02:19.526288+00:00"
  },
  "Politico Europe": {
   "ok": true,
   "n": 10,
   "url": "https://www.politico.eu/feed/",
-  "time": "2026-12-10T19:02:03.238426+00:00"
+  "time": "2026-12-10T21:02:19.574911+00:00"
  },
  "Euronews": {
-  "ok": true,
-  "n": 50,
-  "url": "https://www.euronews.com/rss",
-  "time": "2026-12-10T19:02:03.183773+00:00"
+  "ok": false,
+  "n": 0,
+  "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.euronews.com/rss",
+  "time": "2026-12-10T21:02:19.419843+00:00"
  },
  "The Local Germany": {
-  "ok": true,
-  "n": 20,
-  "url": "https://www.thelocal.de/feeds/rss.php",
-  "time": "2026-12-10T19:02:04.010302+00:00"
+  "ok": false,
+  "n": 0,
+  "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.thelocal.de/feeds/rss.php",
+  "time": "2026-12-10T21:02:19.524917+00:00"
  },
  "Wall Street Journal": {
   "ok": true,
   "n": 71,
   "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
-  "time": "2026-12-10T19:02:03.205692+00:00"
+  "time": "2026-12-10T21:02:19.549821+00:00"
  },
  "The Telegraph": {
   "ok": true,
   "n": 120,
   "url": "https://www.telegraph.co.uk/rss.xml",
-  "time": "2026-12-10T19:02:03.932971+00:00"
+  "time": "2026-12-10T21:02:19.958661+00:00"
  },
  "The Spectator": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 404 Client Error: Not Found for url: https://spectator.com/feed/",
-  "time": "2026-12-10T19:02:05.703794+00:00"
+  "time": "2026-12-10T21:02:21.577805+00:00"
  },
  "New York Post": {
   "ok": true,
-  "n": 24,
+  "n": 21,
   "url": "https://nypost.com/feed/",
-  "time": "2026-12-10T19:02:04.491110+00:00"
+  "time": "2026-12-10T21:02:20.441576+00:00"
  },
  "Fox News": {
   "ok": true,
   "n": 25,
   "url": "https://moxie.foxnews.com/google-publisher/world.xml",
-  "time": "2026-12-10T19:02:03.431028+00:00"
+  "time": "2026-12-10T21:02:19.708351+00:00"
  },
  "National Review": {
   "ok": true,
   "n": 20,
   "url": "https://www.nationalreview.com/feed/",
-  "time": "2026-12-10T19:02:03.538101+00:00"
+  "time": "2026-12-10T21:02:19.878846+00:00"
  },
  "spiked": {
   "ok": true,
   "n": 10,
   "url": "https://www.spiked-online.com/feed/",
-  "time": "2026-12-10T19:02:03.877484+00:00"
+  "time": "2026-12-10T21:02:20.454581+00:00"
  },
  "Spiegel Wissenschaft": {
   "ok": true,
   "n": 20,
   "url": "https://www.spiegel.de/wissenschaft/index.rss",
-  "time": "2026-12-10T19:02:03.890560+00:00"
+  "time": "2026-12-10T21:02:20.239744+00:00"
  },
  "Spiegel Netzwelt": {
   "ok": true,
   "n": 20,
   "url": "https://www.spiegel.de/netzwelt/index.rss",
-  "time": "2026-12-10T19:02:03.931446+00:00"
+  "time": "2026-12-10T21:02:20.349965+00:00"
  },
  "tagesschau Wissen": {
   "ok": true,
   "n": 49,
   "url": "https://www.tagesschau.de/wissen/index~rss2.xml",
-  "time": "2026-12-10T19:02:03.990780+00:00"
+  "time": "2026-12-10T21:02:20.564437+00:00"
  },
  "Zeit Wissen": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 404 Client Error: Not Found for url: https://newsfeed.zeit.de/wissen/index",
-  "time": "2026-12-10T19:02:03.956324+00:00"
+  "time": "2026-12-10T21:02:20.365116+00:00"
  },
  "Zeit Digital": {
   "ok": true,
   "n": 15,
   "url": "https://newsfeed.zeit.de/digital/index",
-  "time": "2026-12-10T19:02:03.794418+00:00"
+  "time": "2026-12-10T21:02:20.214458+00:00"
  },
  "SZ Wissen": {
   "ok": true,
   "n": 15,
   "url": "https://rss.sueddeutsche.de/rss/Wissen",
-  "time": "2026-12-10T19:02:04.273821+00:00"
+  "time": "2026-12-10T21:02:20.129178+00:00"
  },
  "FAZ Wissen": {
   "ok": true,
-  "n": 50,
+  "n": 49,
   "url": "https://www.faz.net/rss/aktuell/wissen/",
-  "time": "2026-12-10T19:02:04.158281+00:00"
+  "time": "2026-12-10T21:02:20.410746+00:00"
  },
  "FAZ Technik": {
   "ok": true,
   "n": 21,
   "url": "https://www.faz.net/rss/aktuell/technik-motor/",
-  "time": "2026-12-10T19:02:04.035036+00:00"
+  "time": "2026-12-10T21:02:20.396993+00:00"
  },
  "Welt Wissenschaft": {
   "ok": true,
   "n": 30,
   "url": "https://www.welt.de/feeds/section/wissenschaft.rss",
-  "time": "2026-12-10T19:02:04.134092+00:00"
+  "time": "2026-12-10T21:02:20.585400+00:00"
  },
  "n-tv Wissen": {
   "ok": true,
   "n": 30,
   "url": "https://www.n-tv.de/wissen/rss",
-  "time": "2026-12-10T19:02:04.104164+00:00"
+  "time": "2026-12-10T21:02:20.423980+00:00"
  },
  "Deutschlandfunk Forschung": {
   "ok": true,
   "n": 200,
   "url": "https://www.deutschlandfunk.de/wissen-106.rss",
-  "time": "2026-12-10T19:02:05.276261+00:00"
+  "time": "2026-12-10T21:02:22.505238+00:00"
  },
  "Focus Wissen": {
   "ok": true,
   "n": 400,
   "url": "https://www.focus.de/wissen/rss",
-  "time": "2026-12-10T19:02:06.580638+00:00"
+  "time": "2026-12-10T21:02:23.727175+00:00"
  },
  "BBC Science": {
   "ok": true,
   "n": 42,
   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
-  "time": "2026-12-10T19:02:04.263361+00:00"
+  "time": "2026-12-10T21:02:20.470405+00:00"
  },
  "BBC Technology": {
   "ok": true,
   "n": 21,
   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
-  "time": "2026-12-10T19:02:04.209576+00:00"
+  "time": "2026-12-10T21:02:20.477599+00:00"
  },
  "Guardian Science": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/science/rss",
-  "time": "2026-12-10T19:02:04.081643+00:00"
+  "time": "2026-12-10T21:02:20.480335+00:00"
  },
  "Guardian Technology": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.theguardian.com/technology/rss",
-  "time": "2026-12-10T19:02:04.161470+00:00"
+  "time": "2026-12-10T21:02:20.503015+00:00"
  },
  "NYT Science": {
   "ok": true,
-  "n": 34,
+  "n": 32,
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml",
-  "time": "2026-12-10T19:02:04.319197+00:00"
+  "time": "2026-12-10T21:02:20.508584+00:00"
  },
  "NYT Space": {
   "ok": true,
   "n": 20,
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Space.xml",
-  "time": "2026-12-10T19:02:04.321224+00:00"
+  "time": "2026-12-10T21:02:20.931496+00:00"
  },
  "NYT Technology": {
   "ok": true,
   "n": 33,
   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml",
-  "time": "2026-12-10T19:02:04.308343+00:00"
+  "time": "2026-12-10T21:02:20.530565+00:00"
  },
  "NPR Science": {
   "ok": true,
   "n": 10,
   "url": "https://feeds.npr.org/1007/rss.xml",
-  "time": "2026-12-10T19:02:04.235828+00:00"
+  "time": "2026-12-10T21:02:20.676225+00:00"
  },
  "Fox News Science": {
   "ok": true,
   "n": 25,
   "url": "https://moxie.foxnews.com/google-publisher/science.xml",
-  "time": "2026-12-10T19:02:04.411906+00:00"
+  "time": "2026-12-10T21:02:20.712109+00:00"
  },
  "NY Post Tech": {
   "ok": true,
   "n": 20,
   "url": "https://nypost.com/tech/feed/",
-  "time": "2026-12-10T19:02:04.427601+00:00"
+  "time": "2026-12-10T21:02:20.709980+00:00"
  },
  "Telegraph Science": {
   "ok": true,
   "n": 58,
   "url": "https://www.telegraph.co.uk/science/rss.xml",
-  "time": "2026-12-10T19:02:04.775543+00:00"
+  "time": "2026-12-10T21:02:21.025975+00:00"
  },
  "WSJ Tech": {
   "ok": true,
   "n": 40,
   "url": "https://feeds.content.dowjones.io/public/rss/RSSWSJD",
-  "time": "2026-12-10T19:02:04.455674+00:00"
+  "time": "2026-12-10T21:02:20.636492+00:00"
  },
  "heise online": {
   "ok": true,
   "n": 154,
   "url": "https://www.heise.de/rss/heise-atom.xml",
-  "time": "2026-12-10T19:02:05.508525+00:00"
+  "time": "2026-12-10T21:02:21.698814+00:00"
  },
  "golem.de": {
   "ok": true,
   "n": 38,
   "url": "https://rss.golem.de/rss.php?feed=RSS2.0",
-  "time": "2026-12-10T19:02:05.286472+00:00"
+  "time": "2026-12-10T21:02:21.783474+00:00"
  },
  "t3n": {
   "ok": true,
   "n": 20,
   "url": "https://t3n.de/rss.xml",
-  "time": "2026-12-10T19:02:04.501665+00:00"
+  "time": "2026-12-10T21:02:20.839584+00:00"
  },
  "netzpolitik.org": {
   "ok": true,
   "n": 25,
   "url": "https://netzpolitik.org/feed/",
-  "time": "2026-12-10T19:02:05.619836+00:00"
+  "time": "2026-12-10T21:02:21.947482+00:00"
  },
  "Spektrum": {
   "ok": true,
   "n": 20,
   "url": "https://www.spektrum.de/alias/rss/spektrum-de-rss-feed/996406",
-  "time": "2026-12-10T19:02:04.684647+00:00"
+  "time": "2026-12-10T21:02:21.083093+00:00"
  },
  "scinexx": {
   "ok": true,
   "n": 10,
   "url": "https://www.scinexx.de/feed/",
-  "time": "2026-12-10T19:02:05.759776+00:00"
+  "time": "2026-12-10T21:02:25.596085+00:00"
  },
  "Raumfahrer.net": {
   "ok": true,
   "n": 15,
   "url": "https://www.raumfahrer.net/feed/",
-  "time": "2026-12-10T19:02:05.338443+00:00"
+  "time": "2026-12-10T21:02:21.736801+00:00"
  },
  "Computerbase": {
   "ok": true,
   "n": 50,
   "url": "https://www.computerbase.de/rss/news.xml",
-  "time": "2026-12-10T19:02:05.325671+00:00"
+  "time": "2026-12-10T21:02:21.933703+00:00"
  },
  "ESA (DE)": {
   "ok": true,
   "n": 15,
   "url": "https://www.esa.int/rssfeed/Germany",
-  "time": "2026-12-10T19:02:05.637227+00:00"
+  "time": "2026-12-10T21:02:22.011767+00:00"
  },
  "Nature News": {
   "ok": true,
   "n": 75,
   "url": "https://www.nature.com/nature.rss",
-  "time": "2026-12-10T19:02:04.968162+00:00"
+  "time": "2026-12-10T21:02:21.182243+00:00"
  },
  "Science News (AAAS)": {
   "ok": true,
   "n": 10,
   "url": "https://www.science.org/rss/news_current.xml",
-  "time": "2026-12-10T19:02:05.154911+00:00"
+  "time": "2026-12-10T21:02:21.395099+00:00"
  },
  "New Scientist": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 406 Client Error: Not Acceptable for url: https://www.newscientist.com/feed/home/",
-  "time": "2026-12-10T19:02:05.413158+00:00"
+  "time": "2026-12-10T21:02:21.579647+00:00"
  },
  "Scientific American": {
   "ok": true,
   "n": 50,
   "url": "https://www.scientificamerican.com/platform/syndication/rss/",
-  "time": "2026-12-10T19:02:05.378026+00:00"
+  "time": "2026-12-10T21:02:21.514725+00:00"
  },
  "Quanta Magazine": {
   "ok": true,
   "n": 5,
   "url": "https://www.quantamagazine.org/feed/",
-  "time": "2026-12-10T19:02:05.395450+00:00"
+  "time": "2026-12-10T21:02:21.655929+00:00"
  },
  "Phys.org": {
   "ok": true,
   "n": 30,
   "url": "https://phys.org/rss-feed/breaking/",
-  "time": "2026-12-10T19:02:05.659343+00:00"
+  "time": "2026-12-10T21:02:21.878588+00:00"
  },
  "ScienceDaily": {
   "ok": true,
   "n": 60,
   "url": "https://www.sciencedaily.com/rss/top/science.xml",
-  "time": "2026-12-10T19:02:05.672271+00:00"
+  "time": "2026-12-10T21:02:21.952914+00:00"
  },
  "Science News": {
   "ok": true,
   "n": 20,
   "url": "https://www.sciencenews.org/feed",
-  "time": "2026-12-10T19:02:05.582430+00:00"
+  "time": "2026-12-10T21:02:21.969354+00:00"
  },
  "The Conversation": {
   "ok": true,
   "n": 50,
   "url": "https://theconversation.com/global/articles.atom",
-  "time": "2026-12-10T19:02:06.046526+00:00"
+  "time": "2026-12-10T21:02:22.296884+00:00"
  },
  "Ars Technica": {
   "ok": true,
   "n": 20,
   "url": "https://feeds.arstechnica.com/arstechnica/index",
-  "time": "2026-12-10T19:02:05.657280+00:00"
+  "time": "2026-12-10T21:02:21.998113+00:00"
  },
  "The Verge": {
   "ok": true,
   "n": 10,
   "url": "https://www.theverge.com/rss/index.xml",
-  "time": "2026-12-10T19:02:05.705297+00:00"
+  "time": "2026-12-10T21:02:22.019816+00:00"
  },
  "Wired": {
   "ok": true,
   "n": 50,
   "url": "https://www.wired.com/feed/rss",
-  "time": "2026-12-10T19:02:05.725642+00:00"
+  "time": "2026-12-10T21:02:22.205332+00:00"
  },
  "TechCrunch": {
   "ok": true,
   "n": 20,
   "url": "https://techcrunch.com/feed/",
-  "time": "2026-12-10T19:02:05.734412+00:00"
+  "time": "2026-12-10T21:02:22.167235+00:00"
  },
  "MIT Technology Review": {
   "ok": true,
   "n": 10,
   "url": "https://www.technologyreview.com/feed/",
-  "time": "2026-12-10T19:02:05.799840+00:00"
+  "time": "2026-12-10T21:02:22.448830+00:00"
  },
  "IEEE Spectrum": {
   "ok": true,
   "n": 30,
   "url": "https://spectrum.ieee.org/feeds/feed.rss",
-  "time": "2026-12-10T19:02:06.178960+00:00"
+  "time": "2026-12-10T21:02:22.641275+00:00"
  },
  "The Register": {
   "ok": true,
   "n": 50,
   "url": "https://www.theregister.com/headlines.atom",
-  "time": "2026-12-10T19:02:06.724363+00:00"
+  "time": "2026-12-10T21:02:23.821353+00:00"
  },
  "Engadget": {
   "ok": true,
   "n": 20,
   "url": "https://www.engadget.com/rss.xml",
-  "time": "2026-12-10T19:02:05.811376+00:00"
+  "time": "2026-12-10T21:02:22.274927+00:00"
  },
  "Tom's Hardware": {
   "ok": true,
   "n": 50,
   "url": "https://www.tomshardware.com/feeds/all",
-  "time": "2026-12-10T19:02:07.035614+00:00"
+  "time": "2026-12-10T21:02:23.372272+00:00"
  },
  "Electrek": {
   "ok": true,
   "n": 150,
   "url": "https://electrek.co/feed/",
-  "time": "2026-12-10T19:02:06.576286+00:00"
+  "time": "2026-12-10T21:02:22.759972+00:00"
  },
  "SpaceNews": {
   "ok": true,
   "n": 14,
   "url": "https://spacenews.com/feed/",
-  "time": "2026-12-10T19:02:05.894064+00:00"
+  "time": "2026-12-10T21:02:22.474852+00:00"
  },
  "Space.com": {
   "ok": true,
   "n": 50,
   "url": "https://www.space.com/feeds/all",
-  "time": "2026-12-10T19:02:07.141513+00:00"
+  "time": "2026-12-10T21:02:23.206285+00:00"
  },
  "NASASpaceflight": {
   "ok": true,
   "n": 10,
   "url": "https://www.nasaspaceflight.com/feed/",
-  "time": "2026-12-10T19:02:06.717594+00:00"
+  "time": "2026-12-10T21:02:23.793283+00:00"
  },
  "Spaceflight Now": {
   "ok": true,
   "n": 10,
   "url": "https://spaceflightnow.com/feed/",
-  "time": "2026-12-10T19:02:06.302797+00:00"
+  "time": "2026-12-10T21:02:22.812862+00:00"
  },
  "Ars Technica Space": {
   "ok": true,
   "n": 20,
   "url": "https://feeds.arstechnica.com/arstechnica/science",
-  "time": "2026-12-10T19:02:06.064865+00:00"
+  "time": "2026-12-10T21:02:22.724595+00:00"
  },
  "Payload": {
   "ok": true,
   "n": 13,
   "url": "https://payloadspace.com/feed/",
-  "time": "2026-12-10T19:02:06.249415+00:00"
+  "time": "2026-12-10T21:02:22.826292+00:00"
  },
  "Universe Today": {
   "ok": true,
   "n": 20,
   "url": "https://www.universetoday.com/feed/",
-  "time": "2026-12-10T19:02:06.259178+00:00"
+  "time": "2026-12-10T21:02:22.837473+00:00"
  },
  "NASA": {
   "ok": true,
   "n": 10,
   "url": "https://www.nasa.gov/news-release/feed/",
-  "time": "2026-12-10T19:02:06.786333+00:00"
+  "time": "2026-12-10T21:02:23.561092+00:00"
  },
  "ESA": {
   "ok": false,
   "n": 0,
   "error": "HTTPError: 404 Client Error: Not Found for url: https://www.esa.int/rssfeed/Our_Activities/Space_News",
-  "time": "2026-12-10T19:02:06.785461+00:00"
+  "time": "2026-12-10T21:02:23.815169+00:00"
  },
  "Planetary Society": {
   "ok": true,
   "n": 50,
   "url": "https://www.planetary.org/rss/articles",
-  "time": "2026-12-10T19:02:06.758385+00:00"
+  "time": "2026-12-10T21:02:23.343065+00:00"
  },
  "Teslarati": {
   "ok": true,
   "n": 10,
   "url": "https://www.teslarati.com/feed/",
-  "time": "2026-12-10T19:02:08.198613+00:00"
+  "time": "2026-12-10T21:02:39.337643+00:00"
  }
 }
