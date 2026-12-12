@@ -58,3 +58,19 @@ radar:
   backfill_candidates: 100
   batch_size: 60               # candidates per Claude call
   keep_days: 60                # how long event cards stay in the app
+
+# Public "AI" tab: what AI has achieved. Claude checks candidates from the news store and these searches.
+ai_progress:
+  model: sonnet                # judging "achievement" and its status needs more care than the radar
+  lookback_days: 2             # Google News window on normal runs
+  max_candidates: 60           # per run
+  backfill_days: 120           # first run (or after changing queries) fills the list from this far back
+  backfill_candidates: 300
+  batch_size: 60
+  keep_days: 365               # achievements stay this long after their last update
+  keyword_regex: '(?<!\w)(AI|KI|A\.I\.|künstliche[nr]? Intelligenz|artificial intelligence|machine learning|maschinelles Lernen|DeepMind|OpenAI|Anthropic|Claude|Gemini|GPT-\d|AlphaFold|AlphaProof|LLM|neural network|language model|Sprachmodell)(?!\w)'
+  achievement_regex: '(solv|prov|proof|disprov|discover|breakthrough|first|record|beats?|outperform|verif|designed|Durchbruch|entdeck|gelöst|bewies|erstmals|Rekord|Olympiad|conjecture|Vermutung|theorem|trial|approv|Nobel)'
+  queries:
+    en: ["AI breakthrough science", "AI solves problem", "AI proof mathematics", "AI discovers", "AI-designed drug trial",
+         "AI-designed protein", "DeepMind breakthrough", "AI conjecture proved", "AI scientific discovery", "AI first time record"]
+    de: ["KI Durchbruch Forschung", "KI entdeckt", "KI löst Problem Mathematik"]

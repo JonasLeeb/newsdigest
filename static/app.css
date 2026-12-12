@@ -148,3 +148,16 @@ mark{background:rgba(242,201,76,.45);color:inherit;border-radius:2px}
 .savebtn{flex:1;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px;font-size:14px;font-weight:600;color:var(--ink)}
 .savebtn.on{background:#b07a12;border-color:#b07a12;color:#fff}
 .star{color:#b07a12;font-weight:700}
+
+/* AI tab (static/ai.js) */
+.chip.st-claimed{background:#f2c14e;color:#1a1a1a;border-color:transparent}
+.chip.st-peer-reviewed{background:#3f7fd1;color:#fff;border-color:transparent}
+.chip.st-verified{background:#2f8f5b;color:#fff;border-color:transparent}
+.chip.st-deployed{background:#23838a;color:#fff;border-color:transparent}
+.chip.st-disputed{background:#d2553f;color:#fff;border-color:transparent}
+.chip.st-refuted{background:#7a2a20;color:#fff;border-color:transparent}
+.ai-card.imp5{border-color:var(--ink);border-width:2px}
+.ai-card.imp5 h3{font-size:18px}
+.ai-card .who{font-size:12.5px;color:var(--muted);margin-top:5px}
+.hist-list{list-style:none;display:grid;gap:6px;font-size:13px}
+.hist-list span{color:var(--muted)}

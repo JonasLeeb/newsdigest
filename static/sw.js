@@ -1,6 +1,6 @@
 /* Offline support: app shell is cached; data is network-first with cache fallback. */
 const CACHE = "digest-__BUILD__";
-const SHELL = ["./", "index.html", "app.js", "radar.js", "app.css", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
+const SHELL = ["./", "index.html", "app.js", "radar.js", "ai.js", "app.css", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

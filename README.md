@@ -58,6 +58,18 @@ language, number of sources, sort). Tap a story for coverage breakdown, factuali
 ## Next (weekend 3)
 LLM framing comparison per story, morning push notification, "my bias" reading tracker.
 
+## AI progress tab
+A public tab listing what AI has actually achieved: solved problems, discoveries, records, first deployments.
+
+- Each run checks AI articles from the feeds plus Google News searches (`config.yaml → ai_progress`).
+  Claude (`claude -p`, model `ai_progress.model`) keeps only concrete achievements and rejects launches, funding and opinion pieces.
+- Each achievement carries a **status**: claimed, peer-reviewed, verified, in use, disputed or refuted. It follows the newest
+  report, so a claim can later turn verified or disputed. Earlier statuses are shown under *Status changes*.
+- The first run (and any change to `queries`) looks back `backfill_days` (120) to fill the list.
+- State: `data/ai_state.json` on the `data` branch. Output: `site/data/ai.json`. Needs `CLAUDE_CODE_OAUTH_TOKEN`.
+  Without it, the last list is still published.
+- Run only this step locally: `python -m newsdigest ai`.
+
 ## Private Radar
 A hidden tab for your own narrow topics (e.g. "new lidar sensors"). Unlock it on your phone by
 long-pressing the **Today** title (or opening `#unlock`) and entering the passphrase.
