@@ -40,6 +40,16 @@ jobs:
           path: ~/.cache/huggingface
           key: hf-${{ hashFiles('config.yaml') }}
 
+      # Bot-generated files (article store, radar state, feed status, archive) live on the
+      # `data` branch as ONE commit that each run replaces, so the repo doesn't grow.
+      - name: Restore data from the data branch
+        run: |
+          if git fetch --depth=1 origin data; then
+            git archive FETCH_HEAD | tar -x
+          else
+            echo "no data branch yet - starting with an empty store"
+          fi
+
       - name: Fetch + build (+ private radar)
         env:
           # Secrets only exist for runs of this repo (schedule, manual, own pushes) - never for forks/PRs.
@@ -47,16 +57,15 @@ jobs:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python -m newsdigest run
 
-      - name: Commit article store and archive
+      - name: Save data to the data branch (one commit, replaced each run)
         run: |
-          git config user.name "digest-bot"
-          git config user.email "digest-bot@users.noreply.github.com"
-          git add data/articles.json.gz data/feed_status.json site/archive
-          [ -f data/radar_state.enc ] && git add data/radar_state.enc
-          git diff --cached --quiet || git commit -m "digest $(date -u +%Y-%m-%dT%H:%MZ)"
-          # The app may have pushed new topics meanwhile: rebase onto it instead of failing.
-          git pull --rebase -X theirs origin main || git pull --rebase origin main
-          git push
+          export GIT_INDEX_FILE="$RUNNER_TEMP/data-index"   # separate index: main is never touched
+          git add -f data/.gitkeep data/articles.json.gz data/feed_status.json site/archive
+          [ -f data/radar_state.enc ] && git add -f data/radar_state.enc
+          commit=$(GIT_AUTHOR_NAME=digest-bot GIT_AUTHOR_EMAIL=digest-bot@users.noreply.github.com \
+                   GIT_COMMITTER_NAME=digest-bot GIT_COMMITTER_EMAIL=digest-bot@users.noreply.github.com \
+                   git commit-tree "$(git write-tree)" -m "data $(date -u +%Y-%m-%dT%H:%MZ)")
+          git push -f origin "$commit:refs/heads/data"
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

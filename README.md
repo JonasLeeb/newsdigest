@@ -23,7 +23,8 @@ After that it updates on its own, and the ~06:17 run is your morning digest.
 ```bash
 pip install torch --index-url https://download.pytorch.org/whl/cpu
 pip install -r requirements.txt
-git pull                                   # gets data/articles.json.gz from the Action
+git fetch origin data                      # the Action's data lives on the `data` branch
+git restore --source=origin/data -- data site/archive   # -> data/articles.json.gz + archive
 python -m newsdigest inspect               # prints the clusters
 python -m newsdigest inspect --threshold 0.35   # stricter: try 0.35–0.50
 python -m newsdigest build && open site/index.html
@@ -45,6 +46,7 @@ python -m newsdigest build && open site/index.html
 | `newsdigest/analyze.py` | coverage, blindspots, Germany flag, ranking |
 | `newsdigest/render.py` | `site/data/stories.json` + daily `site/archive/*.json` |
 | `static/` | the app: `index.html`, `app.js`, `app.css`, `sw.js` (offline), icons |
+| `data` branch | bot output: article store, feed status, radar state, `site/archive/`. One commit, replaced every run, so the repo doesn't grow |
 | `tests/make_sample.py` | fictional offline test data (`--backend tfidf` needs no model) |
 
 ## App

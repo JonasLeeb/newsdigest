@@ -1,3 +1,6 @@
 __pycache__/
 site/*
-!site/archive/
+# site/archive/ is stored on the `data` branch
+# Bot-generated, stored on the `data` branch (see .github/workflows/digest.yml)
+data/*
+!data/.gitkeep

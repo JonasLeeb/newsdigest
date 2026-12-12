@@ -1,7 +1,7 @@
 """Radar: private, user-defined topics -> event cards.
 
 Inputs  : radar/topics.enc           (written by the phone app, encrypted)
-State   : data/radar_state.enc       (cards + seen ids, encrypted, committed by the workflow)
+State   : data/radar_state.enc       (cards + seen ids, encrypted, kept on the `data` branch)
 Output  : site/data/radar.enc        (topics + cards for the app, encrypted)
 
 Privacy : everything about topics is encrypted with RADAR_PASSPHRASE; logs only use
